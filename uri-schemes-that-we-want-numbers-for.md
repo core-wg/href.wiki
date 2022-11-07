@@ -13,3 +13,9 @@ https
 http
 
 ## 1+2 (many)
+
+
+
+## Further references
+
+Bluetooth SIG did this exercise already at https://www.bluetooth.com/wp-content/uploads/2022/11/assigned_numbers_release-1.pdf#page=35 -- but with no priorities in assigning numeric ranges.
