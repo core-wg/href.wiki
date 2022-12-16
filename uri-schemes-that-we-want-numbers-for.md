@@ -23,7 +23,8 @@ Note that MQTT:// (and possibly MQTTS:// ???) are not in here as these are not r
 
 ## Likely 1+1 (232)
 
-http
+(There was an entry for http here -- for consistency, we put this into
+the 1+0 group.)
 
 ## 1+2 (many)
 
