@@ -5,6 +5,7 @@ Sorted by likely encoding we want to go for
 ## Likely 1+0 (24)
 
 | URI scheme | CRI value | Reference |
+|-
 | coap       |        -1 | [RFCthis] |
 | coaps      |        -2 | [RFCthis] |
 | http       |        -3 | [RFCthis] |
